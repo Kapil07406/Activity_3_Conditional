@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Conditional Statements</title>
+</head>
+
+<body>
+
+    <h1>Student Grade Calculator</h1>
+
+    Enter Marks:
+    <input type="number" id="marks">
+
+    <button onclick="checkGrade()">Check Grade</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+
+        function checkGrade() {
+
+            let marks = Number(document.getElementById("marks").value);
+
+            let grade;
+
+            if (marks < 0 || marks > 100) {
+                grade = "Please enter marks between 0 and 100";
+            }
+            else if (marks >= 90) {
+                grade = "Grade A";
+            }
+            else if (marks >= 75) {
+                grade = "Grade B";
+            }
+            else if (marks >= 50) {
+                grade = "Grade C";
+            }
+            else {
+                grade = "Fail";
+            }
+
+            document.getElementById("result").innerHTML = grade;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
